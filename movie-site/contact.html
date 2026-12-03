@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>MovieBox -צור קשר</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+    <body>
+         <header>
+             <a class="active" href="about.html">
+    <img src="images/logo.png" alt="הלוגו של MovieBox">
+    </a>
+    <nav>
+        <a href="index.html">דף הבית</a>
+        <a href="about.html">אודות</a>
+        <a href="contact.html">צור קשר</a>
+    </nav>
+</header>
+    <main>
+        <h1><b>צור קשר</b></h1>
+        <p> יש לכם המלצה על הסרטת שאלה או הערה? כתבו לנו!</p>
+    <form class="contact-form" action="#" method="post">
+         <label for="name">שם מלא</label>
+        <input type="text" id="name" name="name" placeholder="דניאל זסלבסקי" required>
+
+        <label for="email">אימייל</label>
+        <input type="email" id="email" name="email" placeholder="danielzas811@gmail.com" required>
+
+        <label for="phone">טלפון</label>
+        <input type="tel" id="phone" name="phone" placeholder="058-4790371">
+    
+        <label for="genre">הז'אנר האהוב עליכם</label>
+        <select id="genre" name="genre">
+            <option value="comedy">קומדיה</option>
+            <option value="action">אקשן</option>
+            <option value="animation">אנימציה</option>
+            <option value="scifi">מדע בדיוני</option>
+            <option value="drama">דרמה</option>
+
+        <p class="question">כמה סרטים אתם רואים בחודש?</p>
+        <label class="choice"><input type="radio" name="movies" value="0-1">עד סרט אחד</label>
+        <label class="choice"><input type="radio" name="movies" value="2-4">בין 2 ל4 סרטים</label>
+        <label class="choice"><input type="radio" name="movies" value="5+">חמישה סרטים לפחות</label>
+
+        <label for="message">ההודעה שלכם</label>
+        <textarea id="message" name="message" rows="5" placeholder="כתבו כאן..." required></textarea>
+
+        <label class="choice"><input type="checkbox" name="news" value="yes">אני רוצה לקבל המלצות על סרטים חדשים</label>
+
+        <button type="submit">שליחה</button>
+        </select>
+    </form>
+    </main>
+    <footer>
+    <p>
+        <a href="index.html">דף הבית</a>
+        <a href="about.html">אודות</a>
+        <a href="contact.html">צור קשר</a>
+    </p>
+    <p>האתר נבנה על ידי <span>דניאל זסלבסקי</span>, כיתה י'</p>
+    <p>המידע על הסרטים נלקח מאתר<a href="https://www/imdb.com"
+target="_blank">IMDb</a></p>
+<p>&copy; 2026 MovieBox. כל הזכויות שמורות</p>
+</footer>
+    </body>
+    </html>
